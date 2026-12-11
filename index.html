@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>한국 기업 슬라이드 스타일 – 제미나이 노트북용 비공식 Chrome 확장</title>
+  <meta name="description" content="제미나이 노트북(구 NotebookLM)에서 슬라이드의 색상·서체·레이아웃 지침을 입력하는 비공식 Chrome 확장 프로그램입니다. 스타일 선택 화면과 생성 예시를 확인하세요.">
+  <meta name="google-site-verification" content="pd8onJe2Haxn8Cl2MsfP_Yvd-Q1p59-gJxWwOxASyUQ">
+  <link rel="canonical" href="https://bongwoochoi.github.io/kr-slide-style/">
+  <link rel="icon" href="extension/icons/icon48.png">
+  <style>
+    :root { color-scheme: light; --ink: #22241f; --muted: #555a50; --line: #d7d6cc; --paper: #faf9f4; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 "Inter", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+    .wrap { width: min(1180px, 90%); margin: auto; }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:focus-visible { outline: 3px solid #355ab9; outline-offset: 4px; }
+    header, footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 20px 0; }
+    header { border-bottom: 1px solid var(--line); }
+    header a { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; text-decoration: none; }
+    nav { display: flex; gap: 20px; font-size: .9rem; }
+    nav a:hover, header a:focus-visible { text-decoration: underline; }
+    .hero { display: grid; grid-template-columns: 1fr 1.1fr; align-items: center; gap: clamp(30px, 5vw, 70px); padding: clamp(44px, 7vw, 96px) 0; }
+    h1, h2, h3, p, figure { margin: 0; }
+    h1 { font-size: clamp(2.75rem, 5.2vw, 4.7rem); line-height: 1.08; letter-spacing: -.065em; }
+    .intro { margin-top: 24px; font-size: 1.12rem; }
+    .notice, figcaption, footer { color: var(--muted); font-size: .9rem; }
+    .notice { margin-top: 12px; }
+    .install { display: inline-block; margin-top: 25px; border-radius: 7px; padding: 12px 20px; background: var(--ink); color: white; font-weight: 700; text-decoration: none; }
+    .install:hover { background: #3c4436; }
+    .preview { background: #ede8d9; border-radius: 12px; padding: clamp(16px, 3vw, 38px); }
+    figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 5px; }
+    figcaption { margin-top: 10px; }
+    .guide { border-top: 1px solid var(--line); padding: 38px 0 54px; }
+    h2 { font-size: 1.9rem; letter-spacing: -.05em; }
+    .steps { list-style-position: inside; display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; padding: 0; margin: 24px 0 0; }
+    .steps li::marker { font-weight: 700; color: var(--muted); }
+    h3 { display: inline; font-size: 1.15rem; }
+    .steps p { color: var(--muted); margin: 6px 0 16px; }
+    footer { border-top: 1px solid var(--line); }
+    @media (max-width: 780px) { .hero, .steps { grid-template-columns: 1fr; } .hero { gap: 28px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="./"><img src="extension/icons/icon48.png" width="28" height="28" alt="">한국 기업 슬라이드 스타일</a>
+      <nav aria-label="주 메뉴"><a href="#guide">사용 방법</a><a href="privacy-policy/">개인정보 처리방침</a></nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="title">
+        <div>
+          <h1 id="title">한국 기업<br>슬라이드 스타일</h1>
+          <p class="intro">제미나이 노트북(Gemini Notebook, 구 NotebookLM)의 슬라이드 생성 창에 색상·서체·레이아웃 지침을 입력해 주는 <strong>비공식 Chrome 확장 프로그램</strong>입니다.</p>
+          <p class="notice">Google 및 각 기업과 제휴·승인·후원 관계가 없습니다. 생성 예시는 개인이 만든 자료입니다.</p>
+          <a class="install" href="https://chromewebstore.google.com/detail/lggomafojfhlcdebcaogemejmeibdked?hl=ko">Chrome 웹 스토어에서 설치하기</a>
+        </div>
+        <figure class="preview">
+          <img src="screenshot/Result.jpg" width="1280" height="800" alt="노란 테두리와 굵은 제목으로 구성한 발표 자료의 표지">
+          <figcaption>스타일 지침을 적용해 생성한 슬라이드 예시</figcaption>
+        </figure>
+      </section>
+      <section class="guide" id="guide" aria-labelledby="guide-title">
+        <h2 id="guide-title">슬라이드에 스타일을 적용하는 방법</h2>
+        <ol class="steps">
+          <li><h3>스타일 선택</h3>
+            <p>노트북에서 슬라이드 생성 창을 열고 ‘한국 기업 스타일’ 버튼을 누릅니다. 12가지 스타일 중 하나를 선택하세요.</p>
+            <figure><img src="screenshot/Option2-1.jpg" loading="lazy" width="1280" height="800" alt="슬라이드 생성 창에서 한국 기업 스타일 선택 메뉴를 연 모습"></figure>
+          </li>
+          <li><h3>지침 확인 후 생성</h3>
+            <p>입력란에 채워진 디자인 지침을 읽고 발표 목적에 맞게 수정한 뒤 ‘생성’을 누릅니다.</p>
+            <figure><img src="screenshot/Option2-2.jpg" loading="lazy" width="1280" height="800" alt="스타일을 선택한 뒤 슬라이드 지침 입력란에 디자인 설명이 채워진 모습"></figure>
+          </li>
+        </ol>
+      </section>
+    </main>
+    <footer><span>한국 기업 슬라이드 스타일</span><a href="https://github.com/BongwooChoi/kr-slide-style">GitHub에서 소스 코드 보기</a></footer>
+  </div>
+</body>
+</html>
