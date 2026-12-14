@@ -1,52 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>슬라이드 스타일 선택</title>
+  <meta charset="utf-8">
+  <title>한국 기업 스타일</title>
+  <link rel="stylesheet" href="content.css">
   <link rel="stylesheet" href="popup.css">
 </head>
 <body>
-  <div class="container">
-    <header class="header">
-      <h1>🎨 한국 기업 슬라이드 스타일</h1>
-      <p class="subtitle">NotebookLM 슬라이드 스타일 템플릿</p>
-    </header>
-
-    <div id="status-bar" class="status-bar hidden">
-      <span id="status-text"></span>
-    </div>
-
-    <div class="style-grid" id="styleGrid">
-      <!-- 동적으로 생성됨 -->
-    </div>
-
-    <div class="actions">
-      <button id="btnApply" class="btn btn-primary" disabled>
-        선택한 스타일 적용
-      </button>
-      <button id="btnCopy" class="btn btn-secondary" disabled>
-        📋 지침 복사
-      </button>
-    </div>
-
-    <div class="preview-section hidden" id="previewSection">
-      <h3>미리보기</h3>
-      <div class="preview-colors" id="previewColors"></div>
-      <div class="preview-text" id="previewText"></div>
-    </div>
-
-    <div class="disclaimer">
-      <strong>⚠️ 비공식 서드파티 도구</strong>
-      <p>언급된 기업과 제휴·승인 관계가 없으며, 상표는 식별 목적으로만 사용됩니다.</p>
-    </div>
-
-    <footer class="footer">
-      <p>슬라이드 생성 화면의 🎨 한국 기업 스타일 버튼도 사용 가능</p>
-    </footer>
+  <header>
+    <h1>한국 기업 스타일</h1>
+    <span>비공식</span>
+  </header>
+  <p class="notice">Google 및 각 기업과 제휴·승인·후원 관계가 없습니다.</p>
+  <div class="context">
+    <label for="type">콘텐츠 유형</label>
+    <select id="type"></select>
+    <button id="undo" hidden>되돌리기</button>
   </div>
-
+  <div id="picker"></div>
+  <section id="preview" aria-label="디자인 예시" hidden>
+    <div class="sample" aria-hidden="true">
+      <b>분기별 성과</b>
+      <div class="chart"><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div>
+      <strong id="styleName"></strong>
+      <p id="tone"></p>
+      <div id="palette"></div>
+    </div>
+  </section>
+  <details id="details" hidden>
+    <summary>전체 지침 보기</summary>
+    <pre id="prompt"></pre>
+  </details>
+  <footer>
+    <div role="status" id="status"></div>
+    <div class="actions">
+      <button id="apply" disabled>스타일 적용</button>
+      <button id="copy" disabled>지침 복사</button>
+    </div>
+  </footer>
   <script src="styles.js"></script>
+  <script src="picker.js"></script>
   <script src="popup.js"></script>
 </body>
 </html>

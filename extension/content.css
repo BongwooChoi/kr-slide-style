@@ -1,54 +1,133 @@
-/* KB금융 스타일 — 드롭다운 / 알림 */
-
-/* 드롭다운 항목 호버 — KB 강조 행 색상 */
-.krstyle-item:hover {
-  background: #FFF2CC !important;
+[data-krs-toolbar], .krs-panel, .krs-grid, .krs-filters {
+  font: 13px/1.45 'Malgun Gothic', sans-serif;
+  color: #272520;
+  text-align: left;
+  letter-spacing: normal;
 }
 
-.krstyle-item:active {
-  background: #F2EEEA !important;
+[data-krs-toolbar] {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 5px 0 9px;
+  width: 100%;
 }
 
-/* ─── 알림 토스트 ─── */
-.krstyle-notify {
-  position: fixed;
-  top: 24px;
-  left: 50%;
-  transform: translateX(-50%) translateY(-20px);
-  padding: 12px 24px;
-  border-radius: 8px;
-  font-size: 13px;
+[data-krs-toolbar] button, .krs-grid button, .krs-filters button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+[data-krs-toolbar] > button {
+  background: #fffaf0;
+  border: 1px solid #e3ab1b;
+  border-radius: 18px;
+  padding: 6px 12px;
   font-weight: 700;
-  z-index: 9999999;
-  opacity: 0;
-  transition: opacity 0.3s ease, transform 0.3s ease;
-  white-space: pre-line;
-  text-align: center;
-  font-family: 'Malgun Gothic', 'Google Sans', Roboto, sans-serif;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
-  pointer-events: none;
-  border-left: 4px solid;
 }
 
-.krstyle-notify-show {
-  opacity: 1;
-  transform: translateX(-50%) translateY(0);
+[data-krs-toolbar] > [role=status] {
+  font-size: 12px;
+  color: light-dark(#59461c, #ffe3a0);
 }
 
-.krstyle-notify-success {
-  background: #FFF2CC;
-  color: #000000;
-  border-left-color: #FFBC00;
+.krs-panel {
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 16px;
+  width: min(402px, 94vw);
+  max-height: 90vh;
+  overflow: auto;
+  background: white;
+  border: 1px solid #ded8ce;
+  border-radius: 16px;
+  box-shadow: 0 14px 56px #170f0038;
+  color-scheme: light;
 }
 
-.krstyle-notify-warning {
-  background: #FFF2CC;
-  color: #000000;
-  border-left-color: #F38530;
+.krs-panel::backdrop { background: #211d181c; }
+.krs-panel > strong { font-size: 16px; }
+.krs-panel > p { font-size: 12px; margin: 4px 0 14px; color: #635f54; }
+
+.krs-filters {
+  display: flex;
+  gap: 14px;
+  border-bottom: 1px solid #e8e5dd;
+  margin: 0 0 10px;
 }
 
-.krstyle-notify-error {
-  background: #FFEBEE;
-  color: #C62828;
-  border-left-color: #C62828;
+.krs-filters button {
+  font-size: 12px;
+  padding: 6px 1px;
+  color: #625f57;
+  border-bottom: 2px solid transparent;
+}
+
+.krs-filters button[aria-pressed=true] {
+  border-color: #ecab00;
+  color: #24221c;
+  font-weight: 700;
+}
+
+.krs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px 7px;
+}
+
+.krs-grid p {
+  grid-column: 1 / -1;
+  margin: 16px 0;
+  font-size: 12px;
+}
+
+.krs-card {
+  display: flex;
+  background: white;
+  border: 1px solid #e3dfd8;
+  border-radius: 8px;
+}
+
+.krs-card > button:first-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 3px 8px 10px;
+  flex: 1;
+  font-weight: 600;
+}
+
+.krs-card > button:first-child::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border-radius: 5px;
+  background: var(--swatch);
+  box-shadow: inset 0 0 0 1px #0001;
+}
+
+.krs-card > button:last-child {
+  width: 32px;
+  font: 18px/1 sans-serif;
+  color: #746c5e;
+}
+
+.krs-card > button:last-child[aria-pressed=true] { color: #976400; }
+.krs-card:hover, [data-krs-toolbar] > button:hover { background: #fff8e4; }
+.krs-card:has(button:first-child[aria-pressed=true]) {
+  border-color: #c28a00;
+  background: #fff3cc;
+}
+
+[data-krs-toolbar] button:focus-visible, .krs-grid button:focus-visible, .krs-filters button:focus-visible {
+  outline: 2px solid #265abb;
+  outline-offset: -2px;
+  border-radius: 5px;
 }

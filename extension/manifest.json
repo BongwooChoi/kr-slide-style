@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "한국 기업 슬라이드 스타일",
-  "version": "1.0.2",
-  "description": "[비공식] NotebookLM 슬라이드 생성 시 한국 주요 기업의 스타일 지침을 자동 입력합니다. 각 기업과 제휴 관계 없음.",
+  "name": "한국 기업 슬라이드 스타일 – 제미나이 노트북용",
+  "version": "1.1.0",
+  "description": "제미나이 노트북(구 NotebookLM)의 슬라이드·인포그래픽 등에서 기존 요청을 유지하며 한국 기업 스타일 참고 지침을 추가하는 비공식 확장 프로그램입니다.",
   "permissions": ["activeTab", "storage", "scripting"],
   "action": {
     "default_popup": "popup.html",
@@ -23,7 +23,7 @@
         "https://notebooklm.google.com/*",
         "https://notebook.google.com/*"
       ],
-      "js": ["styles.js", "content.js"],
+      "js": ["styles.js", "picker.js", "content.js"],
       "css": ["content.css"]
     }
   ]
