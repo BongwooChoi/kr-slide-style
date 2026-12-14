@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "한국 기업 슬라이드 스타일 – 제미나이 노트북용",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "제미나이 노트북(구 NotebookLM)의 슬라이드·인포그래픽 등에서 기존 요청을 유지하며 한국 기업 스타일 참고 지침을 추가하는 비공식 확장 프로그램입니다.",
   "permissions": ["activeTab", "storage", "scripting"],
   "action": {

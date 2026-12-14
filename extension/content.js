@@ -8,6 +8,7 @@
   const patterns = {
     slides: /슬라이드|slide deck|presentation/i,
     infographic: /인포그래픽|infographic/i,
+    comic: /만화|코믹스?|\bcomics?\b/i,
     video: /동영상|비디오|video overview/i,
     report: /보고서|report/i,
     quiz: /퀴즈|\bquiz(?:zes)?\b/i,

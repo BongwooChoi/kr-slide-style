@@ -68,6 +68,7 @@ function showPreview() {
     return chip;
   });
   byId('palette').replaceChildren(...chips);
+  preview.querySelector('.sample').hidden = type.value === 'comic';
   preview.classList.toggle('text-only', ['quiz', 'cards', 'report'].includes(type.value));
 }
 
