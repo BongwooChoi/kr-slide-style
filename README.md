@@ -39,6 +39,8 @@
 
 ## 사용 방법
 
+[홈페이지](https://bongwoochoi.github.io/kr-slide-style/)에서 [슬라이드 디자인](https://bongwoochoi.github.io/kr-slide-style/notebooklm-slide-design/), [인포그래픽](https://bongwoochoi.github.io/kr-slide-style/notebooklm-infographic/), [만화](https://bongwoochoi.github.io/kr-slide-style/notebooklm-comic/), [보고용 PPT 프롬프트](https://bongwoochoi.github.io/kr-slide-style/notebooklm-ppt-prompt/), [스타일 비교와 생성 예시](https://bongwoochoi.github.io/kr-slide-style/examples/)를 확인할 수 있습니다.
+
 1. 노트북의 스튜디오에서 만들 콘텐츠의 맞춤설정 창을 엽니다. 보고서는 템플릿의 맞춤설정을 선택합니다.
 2. 입력란 위의 **🎨 한국 기업 스타일**을 누르고 원하는 스타일을 선택합니다. 별표로 즐겨찾기를 지정할 수 있습니다.
 3. 내용을 확인한 후 생성합니다. 다른 스타일로 바꾸려면 같은 버튼을 누르고, 추가한 지침을 지우려면 **되돌리기**를 선택합니다.
@@ -53,7 +55,13 @@
 │   ├── popup.*          툴바 팝업 UI
 │   ├── content.*        NotebookLM 페이지 주입 스크립트
 │   └── icons/
-└── privacy-policy/      개인정보 처리방침 페이지 (GitHub Pages)
+├── index.html           GitHub Pages 홈페이지
+├── assets/              홈페이지와 가이드의 공통 CSS, 스크립트, 디자인 시안
+├── notebooklm-*/        콘텐츠별 사용 가이드
+├── examples/            비교 시안과 실제 생성 예시
+├── screenshot/store/    스토어 등록용 1280×800 PNG (01~05 순서)
+├── sitemap.xml          홈페이지와 공개 문서의 URL 목록
+└── privacy-policy/      개인정보 처리방침 페이지
 ```
 
 ## 개인정보 처리방침

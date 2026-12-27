@@ -4,77 +4,167 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>한국 기업 슬라이드 스타일 – 제미나이 노트북용 비공식 Chrome 확장</title>
-  <meta name="description" content="제미나이 노트북(구 NotebookLM)에서 슬라이드의 색상·서체·레이아웃 지침을 입력하는 비공식 Chrome 확장 프로그램입니다. 스타일 선택 화면과 생성 예시를 확인하세요.">
+  <meta name="description" content="제미나이 노트북(구 NotebookLM)에서 슬라이드, 인포그래픽, 만화 등 7가지 콘텐츠에 15가지 참고 스타일을 적용하는 비공식 Chrome 확장입니다. 사용법과 프롬프트 예시를 확인하세요.">
   <meta name="google-site-verification" content="pd8onJe2Haxn8Cl2MsfP_Yvd-Q1p59-gJxWwOxASyUQ">
   <link rel="canonical" href="https://bongwoochoi.github.io/kr-slide-style/">
-  <link rel="icon" href="extension/icons/icon48.png">
-  <style>
-    :root { color-scheme: light; --ink: #22241f; --muted: #555a50; --line: #d7d6cc; --paper: #faf9f4; }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 "Inter", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
-    .wrap { width: min(1180px, 90%); margin: auto; }
-    a { color: inherit; text-underline-offset: .22em; }
-    a:focus-visible { outline: 3px solid #355ab9; outline-offset: 4px; }
-    header, footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 20px 0; }
-    header { border-bottom: 1px solid var(--line); }
-    header a { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; text-decoration: none; }
-    nav { display: flex; gap: 20px; font-size: .9rem; }
-    nav a:hover, header a:focus-visible { text-decoration: underline; }
-    .hero { display: grid; grid-template-columns: 1fr 1.1fr; align-items: center; gap: clamp(30px, 5vw, 70px); padding: clamp(44px, 7vw, 96px) 0; }
-    h1, h2, h3, p, figure { margin: 0; }
-    h1 { font-size: clamp(2.75rem, 5.2vw, 4.7rem); line-height: 1.08; letter-spacing: -.065em; }
-    .intro { margin-top: 24px; font-size: 1.12rem; }
-    .notice, figcaption, footer { color: var(--muted); font-size: .9rem; }
-    .notice { margin-top: 12px; }
-    .install { display: inline-block; margin-top: 25px; border-radius: 7px; padding: 12px 20px; background: var(--ink); color: white; font-weight: 700; text-decoration: none; }
-    .install:hover { background: #3c4436; }
-    .preview { background: #ede8d9; border-radius: 12px; padding: clamp(16px, 3vw, 38px); }
-    figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 5px; }
-    figcaption { margin-top: 10px; }
-    .guide { border-top: 1px solid var(--line); padding: 38px 0 54px; }
-    h2 { font-size: 1.9rem; letter-spacing: -.05em; }
-    .steps { list-style-position: inside; display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; padding: 0; margin: 24px 0 0; }
-    .steps li::marker { font-weight: 700; color: var(--muted); }
-    h3 { display: inline; font-size: 1.15rem; }
-    .steps p { color: var(--muted); margin: 6px 0 16px; }
-    footer { border-top: 1px solid var(--line); }
-    @media (max-width: 780px) { .hero, .steps { grid-template-columns: 1fr; } .hero { gap: 28px; } }
-  </style>
+  <link rel="icon" href="./extension/icons/icon48.png">
+  <link rel="stylesheet" href="./assets/site.css">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="한국 기업 슬라이드 스타일">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="한국 기업 슬라이드 스타일 – 제미나이 노트북용 비공식 Chrome 확장">
+  <meta property="og:description" content="제미나이 노트북(구 NotebookLM)에서 슬라이드, 인포그래픽, 만화 등 7가지 콘텐츠에 15가지 참고 스타일을 적용하는 비공식 Chrome 확장입니다. 사용법과 프롬프트 예시를 확인하세요.">
+  <meta property="og:url" content="https://bongwoochoi.github.io/kr-slide-style/">
+  <meta property="og:image" content="https://bongwoochoi.github.io/kr-slide-style/screenshot/store/01.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "한국 기업 슬라이드 스타일",
+        "applicationCategory": "BrowserApplication",
+        "softwareRequirements": "Google Chrome 또는 Microsoft Edge",
+        "url": "https://bongwoochoi.github.io/kr-slide-style/",
+        "description": "제미나이 노트북(구 NotebookLM)에서 슬라이드, 인포그래픽, 만화 등 7가지 콘텐츠에 15가지 참고 스타일을 적용하는 비공식 Chrome 확장입니다. 사용법과 프롬프트 예시를 확인하세요.",
+        "installUrl": "https://chromewebstore.google.com/detail/lggomafojfhlcdebcaogemejmeibdked",
+        "image": "https://bongwoochoi.github.io/kr-slide-style/screenshot/store/01.png",
+        "screenshot": [
+          "https://bongwoochoi.github.io/kr-slide-style/screenshot/store/01.png",
+          "https://bongwoochoi.github.io/kr-slide-style/screenshot/store/02.png",
+          "https://bongwoochoi.github.io/kr-slide-style/screenshot/store/03.png",
+          "https://bongwoochoi.github.io/kr-slide-style/screenshot/store/04.png",
+          "https://bongwoochoi.github.io/kr-slide-style/screenshot/store/05.png"
+        ],
+        "inLanguage": "ko"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://bongwoochoi.github.io/kr-slide-style/#faq",
+        "inLanguage": "ko",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "어떤 콘텐츠에 쓸 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "슬라이드·인포그래픽·만화·동영상에는 색상과 시각 구성 지침을, 보고서·퀴즈·플래시카드에는 문체와 내용 구성 지침을 더합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "확장이 내 요청을 저장하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "작성한 요청은 확장 저장소에 보관하지 않습니다. 마지막으로 선택한 스타일과 즐겨찾기, 스타일별 마지막 적용 또는 복사 시각을 브라우저에 저장합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "기업의 공식 디자인을 제공하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "기업명은 스타일을 구분하는 용도로만 사용합니다. 생성한 자료는 기업의 공식 자료가 아니며 색상과 배치는 생성할 때마다 달라질 수 있습니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script defer src="./assets/site.js"></script>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <a href="./"><img src="extension/icons/icon48.png" width="28" height="28" alt="">한국 기업 슬라이드 스타일</a>
-      <nav aria-label="주 메뉴"><a href="#guide">사용 방법</a><a href="privacy-policy/">개인정보 처리방침</a></nav>
-    </header>
-    <main>
-      <section class="hero" aria-labelledby="title">
-        <div>
-          <h1 id="title">한국 기업<br>슬라이드 스타일</h1>
-          <p class="intro">제미나이 노트북(Gemini Notebook, 구 NotebookLM)의 슬라이드 생성 창에 색상·서체·레이아웃 지침을 입력해 주는 <strong>비공식 Chrome 확장 프로그램</strong>입니다.</p>
-          <p class="notice">Google 및 각 기업과 제휴·승인·후원 관계가 없습니다. 생성 예시는 개인이 만든 자료입니다.</p>
-          <a class="install" href="https://chromewebstore.google.com/detail/lggomafojfhlcdebcaogemejmeibdked?hl=ko">Chrome 웹 스토어에서 설치하기</a>
-        </div>
-        <figure class="preview">
-          <img src="screenshot/Result.jpg" width="1280" height="800" alt="노란 테두리와 굵은 제목으로 구성한 발표 자료의 표지">
-          <figcaption>스타일 지침을 적용해 생성한 슬라이드 예시</figcaption>
+  <header>
+    <a class="brand" href="./"><img src="./extension/icons/icon48.png" width="34" height="34" alt="">한국 기업 슬라이드 스타일</a>
+    <nav aria-label="주 메뉴">
+      <a href="#guide">사용 방법</a>
+      <a href="#guides">가이드</a>
+      <a href="./examples/">예시 비교</a>
+      <a href="./privacy-policy/">개인정보 처리방침</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">제미나이 노트북용 비공식 Chrome 확장</div>
+        <h1>내가 쓴 요청에<br><mark>스타일</mark>을 더하세요</h1>
+        <p class="lead">제미나이 노트북(구 NotebookLM)에서 15가지 스타일 중 하나를 고르세요. 슬라이드, 인포그래픽, 만화에 맞는 디자인 지침을 요청 뒤에 붙여 드립니다.</p>
+        <div class="actions"><a class="install" href="https://chromewebstore.google.com/detail/lggomafojfhlcdebcaogemejmeibdked?hl=ko&amp;utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=home">Chrome 웹 스토어에서 설치하기<span aria-hidden="true">↗</span></a><a href="examples/">시안 비교하기 →</a></div>
+        <p class="small">Google 및 각 기업과 제휴·승인·후원 관계가 없습니다.</p>
+      </div>
+      <figure class="demo">
+          <img src="./assets/mint.svg" width="800" height="450" alt="민트색 바탕에 알람 시계와 15분을 강조한 문구">
+          <div class="options" role="group" aria-label="스타일 시안 바꾸기" hidden>
+            <button type="button" aria-pressed="true" style="--dot:#2AC1BC" data-image="./assets/mint.svg" data-alt="민트색 바탕에 알람 시계와 15분을 강조한 문구" data-caption="배민 스타일 참고 시안 · 일상 사물과 짧은 제목으로 발표를 시작할 때">삽화 중심</button>
+            <button type="button" aria-pressed="false" style="--dot:#3182F6" data-image="./assets/blue.svg" data-alt="이전 60분과 현재 45분을 비교한 두 막대와 25% 단축 문구" data-caption="토스 스타일 참고 시안 · 두 값의 차이를 빠르게 보여 줄 때">수치 강조</button>
+            <button type="button" aria-pressed="false" style="--dot:#FFBC00" data-image="./assets/yellow.svg" data-alt="이전 60분, 현재 45분, 단축 시간 15분을 나란히 정리한 표" data-caption="KB금융 스타일 참고 시안 · 회의 후 자료에서 정확한 값을 찾을 때">비교표</button>
+            <button type="button" aria-pressed="false" style="--dot:#1428A0" data-image="./assets/navy.svg" data-alt="남색 배경에 15분 단축이라는 핵심 숫자를 크게 배치한 표지" data-caption="삼성 스타일 참고 시안 · 슬라이드 한 장에 결론 하나를 남길 때">큰 제목</button>
+          </div>
+          <figcaption aria-live="polite">배민 스타일 참고 시안 · 일상 사물과 짧은 제목으로 발표를 시작할 때</figcaption>
         </figure>
-      </section>
-      <section class="guide" id="guide" aria-labelledby="guide-title">
-        <h2 id="guide-title">슬라이드에 스타일을 적용하는 방법</h2>
+    </section>
+    <section class="band split" id="guide">
+      <div>
+        <h2>스타일 적용 방법</h2>
         <ol class="steps">
-          <li><h3>스타일 선택</h3>
-            <p>노트북에서 슬라이드 생성 창을 열고 ‘한국 기업 스타일’ 버튼을 누릅니다. 15가지 스타일 중 하나를 선택하세요.</p>
-            <figure><img src="screenshot/Option2-1.jpg" loading="lazy" width="1280" height="800" alt="슬라이드 생성 창에서 한국 기업 스타일 선택 메뉴를 연 모습"></figure>
-          </li>
-          <li><h3>지침 확인 후 생성</h3>
-            <p>입력란에 채워진 디자인 지침을 읽고 발표 목적에 맞게 수정한 뒤 ‘생성’을 누릅니다.</p>
-            <figure><img src="screenshot/Option2-2.jpg" loading="lazy" width="1280" height="800" alt="스타일을 선택한 뒤 슬라이드 지침 입력란에 디자인 설명이 채워진 모습"></figure>
-          </li>
+          <li><strong>맞춤설정 열기</strong>노트북의 스튜디오에서 만들 콘텐츠의 맞춤설정을 열고 원하는 내용을 적으세요.</li>
+          <li><strong>스타일 고르기</strong>입력란 위의 ‘한국 기업 스타일’을 누르면 선택창이 열립니다. 자주 쓰는 스타일은 별표로 모아 두세요.</li>
+          <li><strong>지침 확인 후 생성하기</strong>요청 뒤에 추가된 지침을 읽고 생성하세요. 생성 전에는 스타일을 바꾸거나 ‘되돌리기’로 지침을 지울 수 있습니다.</li>
         </ol>
+      </div>
+      <figure>
+          <a href="./screenshot/store/03.png" aria-label="슬라이드 스타일 선택창과 입력 지침 예시 크게 보기"><img src="./screenshot/store/03.png" loading="lazy" width="1280" height="800" alt="슬라이드 스타일 선택창과 입력 지침 예시"></a>
+          <figcaption>스타일을 선택한 뒤 요청과 지침을 확인하세요. 이미지를 누르면 크게 볼 수 있습니다.</figcaption>
+        </figure>
+    </section>
+    <section class="band" id="guides">
+      <h2>무엇을 만들고 싶으세요?</h2>
+      <div class="guides">
+        <a href="./notebooklm-slide-design/">
+          <img src="./assets/mint.svg" alt="" loading="lazy" width="800" height="450">
+          <div><h3>슬라이드 디자인</h3><span>요청을 남겨 두고 스타일만 바꾸기</span></div>
+        </a>
+        <a href="./notebooklm-infographic/">
+          <img src="./assets/infographic.svg" alt="" loading="lazy" width="800" height="450">
+          <div><h3>인포그래픽</h3><span>숫자의 기준과 단위를 한 화면에 담기</span></div>
+        </a>
+        <a href="./notebooklm-comic/">
+          <img src="./assets/comic.svg" alt="" loading="lazy" width="800" height="450">
+          <div><h3>만화·코믹스</h3><span>컷마다 행동과 대사를 나누기</span></div>
+        </a>
+        <a href="./notebooklm-ppt-prompt/">
+          <img src="./assets/navy.svg" alt="" loading="lazy" width="800" height="450">
+          <div><h3>보고용 PPT 프롬프트</h3><span>보고 목적에 맞는 요청 문장 복사하기</span></div>
+        </a>
+        <a href="./examples/">
+          <img src="./assets/yellow.svg" alt="" loading="lazy" width="800" height="450">
+          <div><h3>스타일 비교와 실제 예시</h3><span>네 가지 시안과 실제 생성 결과 살펴보기</span></div>
+        </a>
+      </div>
+    </section>
+    <section class="band" id="faq">
+        <h2>자주 묻는 질문</h2>
+        <details>
+          <summary>어떤 콘텐츠에 쓸 수 있나요?</summary>
+          <p>슬라이드·인포그래픽·만화·동영상에는 색상과 시각 구성 지침을, 보고서·퀴즈·플래시카드에는 문체와 내용 구성 지침을 더합니다.</p>
+        </details>
+        <details>
+          <summary>확장이 내 요청을 저장하나요?</summary>
+          <p>작성한 요청은 확장 저장소에 보관하지 않습니다. 마지막으로 선택한 스타일과 즐겨찾기, 스타일별 마지막 적용 또는 복사 시각을 브라우저에 저장합니다.</p>
+        </details>
+        <details>
+          <summary>기업의 공식 디자인을 제공하나요?</summary>
+          <p>기업명은 스타일을 구분하는 용도로만 사용합니다. 생성한 자료는 기업의 공식 자료가 아니며 색상과 배치는 생성할 때마다 달라질 수 있습니다.</p>
+        </details>
       </section>
-    </main>
-    <footer><span>한국 기업 슬라이드 스타일</span><a href="https://github.com/BongwooChoi/kr-slide-style">GitHub에서 소스 코드 보기</a></footer>
-  </div>
+  </main>
+  <footer>
+    <span>비공식 도구 · Google 및 각 기업과 제휴·승인·후원 관계가 없습니다.</span>
+    <a href="https://github.com/BongwooChoi/kr-slide-style">GitHub 소스 코드 ↗</a>
+  </footer>
 </body>
 </html>

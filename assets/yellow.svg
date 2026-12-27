@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="Noto Sans KR, Malgun Gothic, Apple SD Gothic Neo, sans-serif" letter-spacing="-1" fill="#191C24"><title>주간 회의 시간 비교표. 15분 단축</title>
+<path fill="#fff" d="M0 0H800V450H0Z"/>
+<path fill="#FFBC00" d="M0 0H800V108H0Z"/>
+<text x="50" y="71" font-size="40" font-weight="900" letter-spacing="-2">주간 회의 시간 비교</text>
+<path fill="#f6f4ef" d="M48 151H752V250H48Z"/>
+<path fill="none" stroke="#b8b6ac" stroke-width="2" d="M48 151H752M48 250H752M282 151V333M517 151V333M48 333H752"/>
+<g text-anchor="middle" font-size="25" font-weight="700">
+<text x="165" y="209">이전</text><text x="400" y="209">현재</text><text x="635" y="209">단축 시간</text></g>
+<g text-anchor="middle" font-size="40" font-weight="900">
+<text x="165" y="306">60분</text><text x="400" y="306">45분</text><text x="635" y="306" fill="#b14902">15분</text></g>
+<circle cx="61" cy="389" r="9" fill="#ffbc00"/><text x="85" y="398" font-size="24" font-weight="700">회의 1회당 소요 시간 25% 감소</text>
+</svg>

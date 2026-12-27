@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="Noto Sans KR, Malgun Gothic, Apple SD Gothic Neo, sans-serif" letter-spacing="-1" fill="#191C24"><title>회의 1회 60분에서 45분으로 25% 단축. 예시 데이터</title>
+<path fill="#fff8f1" d="M0 0H800V450H0Z"/>
+<text x="52" y="78" font-size="34" font-weight="800">주간 회의, 얼마나 짧아졌을까요?</text>
+<circle cx="190" cy="245" r="101" fill="none" stroke="#ffe2c9" stroke-width="43"/>
+<circle cx="190" cy="245" r="101" fill="none" stroke="#FF6F0F" stroke-width="43" stroke-dasharray="158.65 500" transform="rotate(-90 190 245)"/>
+<text x="190" y="258" font-size="49" letter-spacing="-2" font-weight="900" text-anchor="middle">25%</text>
+<text x="190" y="294" font-size="23" font-weight="700" text-anchor="middle">단축</text>
+<rect x="366" y="137" width="373" height="214" fill="#fff" rx="21"/>
+<g font-weight="700" font-size="23"><text x="396" y="192">이전</text><text x="684" y="192" text-anchor="end">60분</text>
+<rect x="396" y="206" width="288" height="22" rx="10" fill="#4D5159"/>
+<text x="396" y="283">현재</text><text x="684" y="283" text-anchor="end">45분</text>
+<rect x="396" y="297" width="216" height="22" rx="10" fill="#FF6F0F"/></g>
+<text x="52" y="410" font-size="19" fill="#4D5159">주간 회의 1회 기준  ·  설명을 위한 가상 수치</text>
+</svg>

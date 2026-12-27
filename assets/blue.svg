@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="Noto Sans KR, Malgun Gothic, Apple SD Gothic Neo, sans-serif" letter-spacing="-1" fill="#191C24"><title>주간 회의 시간 25% 단축. 60분과 45분 막대그래프</title>
+<path fill="#fff" d="M0 0H800V450H0Z"/>
+<text x="60" y="76" font-size="25" font-weight="700" fill="#4E5968">주간 회의 시간</text>
+<text x="56" y="162" font-size="58" font-weight="900" letter-spacing="-3"><tspan fill="#1B64DA">25%</tspan> 줄었어요</text>
+<g font-size="25" font-weight="700">
+<text x="60" y="266" fill="#4E5968">이전</text>
+<text x="60" y="350" fill="#1B64DA">현재</text>
+<rect x="140" y="223" width="576" height="65" rx="15" fill="#e9edf3"/>
+<rect x="140" y="307" width="432" height="65" rx="15" fill="#3182F6"/>
+<text x="633" y="265">60분</text><text x="487" y="350" fill="white">45분</text>
+</g>
+</svg>

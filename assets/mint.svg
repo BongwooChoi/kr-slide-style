@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="Noto Sans KR, Malgun Gothic, Apple SD Gothic Neo, sans-serif" letter-spacing="-1" fill="#191C24"><title>회의는 짧게, 15분은 내게. 60분에서 45분으로 단축한 예시</title>
+<path fill="#2AC1BC" d="M0 0H800V450H0Z"/>
+<text x="55" y="70" font-size="23" font-weight="800">주간 회의 리포트</text>
+<path fill="#FFDA45" d="M52 262L227 253L231 279L57 281Z"/>
+<g font-size="69" font-weight="950" letter-spacing="-5">
+<text x="52" y="187">회의는 짧게,</text>
+<text x="52" y="270">15분은 내게.</text>
+</g>
+<text x="55" y="381" font-size="27" font-weight="700">60분 → 45분</text>
+<g transform="translate(590 227) rotate(10) scale(.92)" stroke="#191C24" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-90 73L-111 132L-85 132L-58 99M90 73L111 132L85 132L58 99" fill="#191C24"/>
+<path d="M0-116V-149M-73-72L-94-99M73-72L94-99"/><path fill="#FFDA45" d="M-28-151Q-28-163 0-163T28-151Z"/>
+<path fill="#FFDA45" d="M-152-81A52 52 0 0 1-67-143Z M152-81A52 52 0 0 0 67-143Z"/>
+<circle r="125" fill="#FFDA45"/><circle r="103" fill="white"/>
+<path d="M0-99A99 99 0 0 1 99 0H0Z" fill="#ffdc53" stroke="none"/>
+<path transform="rotate(0)" d="M0-91v12" stroke-width="7"/><path transform="rotate(30)" d="M0-91v7" stroke-width="4"/><path transform="rotate(60)" d="M0-91v7" stroke-width="4"/><path transform="rotate(90)" d="M0-91v12" stroke-width="7"/><path transform="rotate(120)" d="M0-91v7" stroke-width="4"/><path transform="rotate(150)" d="M0-91v7" stroke-width="4"/><path transform="rotate(180)" d="M0-91v12" stroke-width="7"/><path transform="rotate(210)" d="M0-91v7" stroke-width="4"/><path transform="rotate(240)" d="M0-91v7" stroke-width="4"/><path transform="rotate(270)" d="M0-91v12" stroke-width="7"/><path transform="rotate(300)" d="M0-91v7" stroke-width="4"/><path transform="rotate(330)" d="M0-91v7" stroke-width="4"/>
+<path d="M-48-35L0 0V-66" stroke-width="10" fill="none"/><circle r="10" fill="#191C24"/>
+<path d="M-182-129L-162-120M-161-164L-144-148M182-129L162-120M161-164L144-148" stroke-width="8"/>
+</g>
+</svg>

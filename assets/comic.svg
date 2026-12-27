@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="Noto Sans KR, Malgun Gothic, Apple SD Gothic Neo, sans-serif" letter-spacing="-1" fill="#191C24"><title>회의 계획을 바꾸는 두 컷 만화. 60분이던 회의를 45분으로 줄이는 제안</title>
+<path fill="#fff" d="M0 0H800V450H0Z"/>
+<g transform="translate(17 21)">
+<rect x="0" y="0" width="373" height="407" fill="#ffedac"/>
+<g stroke="#202128" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M74 399Q76 322 157 312H200Q277 323 286 399" fill="#2AC1BC"/>
+<path d="M155 279V319Q173 348 197 318V277" fill="#ffdbb4"/>
+<path d="M100 253Q67 224 93 176Q103 149 143 151C152 113 206 133 220 147Q286 140 262 207L132 314Q97 299 100 253" fill="#26282d"/>
+<path d="M119 240Q84 217 87 254Q92 275 120 271Q134 311 197 300Q256 291 252 236L242 189Q196 198 165 166Q157 210 121 213Z" fill="#ffdbb4"/>
+<path d="M180 215v8M222 211v8" stroke-width="9"/>
+<path d="M201 225l7 11-8 3" fill="none" stroke-width="3"/>
+<ellipse cx="158" cy="244" rx="13" ry="6" fill="#fa9e81" stroke="none"/>
+<path d="M184 267Q193 256 211 262" fill="none"/>
+<path d="M105 396L109 370M232 367L234 397"/>
+<path d="M223 400L207 326H337L351 400Z" fill="#fff"/>
+<circle cx="278" cy="362" r="8" fill="#ffda45" stroke-width="3"/>
+</g>
+<path fill="#fff" stroke="#202128" stroke-width="4" d="M51 23H320Q351 23 351 54V65Q351 99 320 99H268L244 126L243 99H51Q20 99 20 65V54Q20 23 51 23Z"/>
+<text x="185" y="72" font-size="29" font-weight="800" text-anchor="middle">또 60분 회의예요?</text>
+<path d="M60 180L35 167M52 209H25" stroke="#202128" stroke-width="6" stroke-linecap="round"/>
+<rect width="373" height="407" fill="none" stroke="#202128" stroke-width="8"/>
+<path d="M0 400H373" stroke="#202128" stroke-width="9"/>
+</g>
+<g transform="translate(410 21)">
+<rect width="373" height="407" fill="#bcf0e9"/>
+<g stroke="#202128" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M74 399Q76 322 157 312H200Q277 323 286 399" fill="#2AC1BC"/>
+<path d="M155 279V319Q173 348 197 318V277" fill="#ffdbb4"/>
+<path d="M100 253Q67 224 93 176Q103 149 143 151C152 113 206 133 220 147Q286 140 262 207L132 314Q97 299 100 253" fill="#26282d"/>
+<path d="M119 240Q84 217 87 254Q92 275 120 271Q134 311 197 300Q256 291 252 236L242 189Q196 198 165 166Q157 210 121 213Z" fill="#ffdbb4"/>
+<path d="M180 215v8M222 211v8" stroke-width="9"/>
+<path d="M201 225l7 11-8 3" fill="none" stroke-width="3"/>
+<ellipse cx="158" cy="244" rx="13" ry="6" fill="#fa9e81" stroke="none"/>
+<path d="M176 249Q196 256 222 245Q202 292 176 249Z" fill="#fff"/>
+<path d="M105 396L109 370M232 367L234 397"/>
+<path d="M223 400L207 326H337L351 400Z" fill="#fff"/>
+<circle cx="278" cy="362" r="8" fill="#ffda45" stroke-width="3"/>
+</g>
+<path fill="#fff" stroke="#202128" stroke-width="4" d="M51 23H320Q351 23 351 54V65Q351 99 320 99H268L244 126L243 99H51Q20 99 20 65V54Q20 23 51 23Z"/>
+<text x="185" y="72" font-size="29" font-weight="800" text-anchor="middle">45분으로 줄여 봐요!</text>
+<path d="M313 150Q316 184 344 188Q314 191 313 226Q310 191 282 188Q311 183 313 150ZM57 264Q60 289 81 290Q60 294 57 318Q54 294 33 290Q54 288 57 264Z" fill="#ffda45" stroke="#202128" stroke-width="4"/>
+<rect width="373" height="407" fill="none" stroke="#202128" stroke-width="8"/>
+<path d="M0 400H373" stroke="#202128" stroke-width="9"/>
+</g>
+</svg>
